@@ -66,10 +66,12 @@
     "@dcloudio/uni-mp-xhs": "3.0.0-4070620250821001",
     "@dcloudio/uni-quickapp-webview": "3.0.0-4070620250821001",
     "@dcloudio/uni-ui": "^1.5.11",
+    "lodash": "^4.17.21",
     "pinia": "2.0.27",
     "pinia-plugin-persistedstate": "^3.2.0",
     "vue": "^3.5.20",
-    "vue-i18n": "^9.2.2"
+    "vue-i18n": "^9.2.2",
+    "wot-design-uni": "^1.13.0"
   },
   "devDependencies": {
     "@dcloudio/types": "^3.4.19",

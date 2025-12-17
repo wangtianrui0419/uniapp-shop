@@ -15,7 +15,6 @@ onHide(() => {
 <style lang="scss">
 // 字体图标
 @import '@/styles/fonts.scss';
-
 view,
 navigator,
 input,
@@ -47,5 +46,16 @@ image {
   display: -webkit-box;
   -webkit-line-clamp: 2;
   -webkit-box-orient: vertical;
+}
+
+switch {
+  padding: 0;
+  margin: 0;
+}
+
+/* 在App.vue中定义全局样式 */
+:root {
+  --window-height: 100vh;
+  --wot-tabs-nav-line-bg-color: #27ba9b; /* 修改滑块颜色 */
 }
 </style>

@@ -1,3 +1,4 @@
+/* 定义自定义字体 */
 @font-face {
   font-family: 'erabbit';
   src: url('https://at.alicdn.com/t/c/font_4009193_lnbhmo3yos.woff?t=1681201348304') format('woff'),
@@ -6,6 +7,7 @@
       format('svg');
 }
 
+/* 定义图标基础样式 */
 [class^='icon-'],
 [class*=' icon-'] {
   font-family: 'erabbit' !important;
@@ -13,7 +15,7 @@
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
-
+/* 定义具体图标的字符编码 */
 .icon-mail:before {
   content: '\e644';
 }
@@ -139,7 +141,7 @@
 }
 
 .icon-filter:before {
-  content: '\e629';
+  content: '\e629'; /* 心形图标的 Unicode */
 }
 
 .icon-home:before {
